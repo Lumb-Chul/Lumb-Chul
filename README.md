@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+![Anilist watched](https://geniusanime.com/widgets/anilist?username=lumbchu&theme=catppuccin)
+<!-- ![Last.fm listening](https://descent.live/lumbchu) -->
 <!--
 **Lumb-Chul/Lumb-Chul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
